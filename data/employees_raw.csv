@@ -1,0 +1,10 @@
+ Employee ID , Name , Department , Salary , Join Date , Email 
+101,  Anitha  ,HR,35000,2023-01-15,anitha@example.com
+102,Ravi, finance ,42000,2022/06/10,RAVI@example.com
+103,Meena,IT,,2024-03-01,meena@example.com
+104,Kumar,Sales,39000,01-12-2023,kumar@example.com
+102,Ravi,Finance,42000,2022-06-10,ravi@example.com
+105,  Divya,it ,not available,2023-08-20,divya@example.com
+106,Arun,,31000,2024-02-14,arun@example.com
+107,Priya,HR,46000,2021-11-05,invalid-email
+108,Sanjay,Sales,40000,2023-09-18,sanjay@example.com
